@@ -6,5 +6,5 @@ main game:
 ![image](https://user-images.githubusercontent.com/75516947/217502355-4bb317c4-6376-4689-87cf-dcfb366adbd6.png)
 play when idle!
 ![image](https://user-images.githubusercontent.com/75516947/217502371-a2c67f87-b082-4aa4-b362-656059713af6.png)
-multitask and play!
+watch videos and click cookies!
 ![image](https://user-images.githubusercontent.com/75516947/217502402-b7792225-f64b-46cb-bcbf-822732deea6a.png)
