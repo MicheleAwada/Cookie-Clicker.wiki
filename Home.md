@@ -1,4 +1,5 @@
 Welcome to the Cookie-Clicker wiki!
+
 start screen:
 ![image](https://user-images.githubusercontent.com/75516947/217502299-153be46a-619a-4c79-94e0-2bfb6ade681c.png)
 main game:
